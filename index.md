@@ -5,6 +5,16 @@ subtitle: "LAB Material and Assignments"
 
 ## 3 December 2026
 
+- **docs: fix remaining markdown lint issue**
+  - [homework/homework-2.md](homework/homework-2.md)
+- **docs: fix markdown validation errors**
+  - [README.md](README.md)
+  - [homework/homework-1.md](homework/homework-1.md)
+  - [homework/homework-2.md](homework/homework-2.md)
+  - [labs/2-data-collection-storage.md](labs/2-data-collection-storage.md)
+  - [labs/3-asr.md](labs/3-asr.md)
+  - [labs/4-training.md](labs/4-training.md)
+  - [labs/5-model-quantization.md](labs/5-model-quantization.md)
 - **docs: add homework 2 assignment**
   - [homework/homework-2.md](homework/homework-2.md)
 
