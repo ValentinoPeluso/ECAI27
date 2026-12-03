@@ -115,7 +115,6 @@ Complete `HW2-Gatekeeper-Training.ipynb` using the provided `TinyGatekeeperNet`:
 
 Inspect the ONNX graph of `results/gatekeeper_fp32.onnx` (for example using `onnx.load` to list operator types and parameter tensor sizes, or [Netron](https://netron.app/)) and evaluate the post-training quantization (PTQ) strategies (`4-bit`, `Dynamic 8-bit`, and `Static 8-bit`):
 
-
 1. In `HW2-Gatekeeper-Training.ipynb`, implement the three PTQ strategies and benchmark the quantized models on the Raspberry Pi 4 alongside the original FP32 model.
 2. Identify which quantization strategy makes the most sense to minimize **both** storage size and Raspberry Pi 4 inference latency for the gatekeeper network.
 3. In your report, complete Table 2 and explain why your chosen scheme outperforms the others on this specific architecture (consider the breakdown of the different layers and ONNX operators).
