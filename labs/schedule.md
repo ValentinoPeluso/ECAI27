@@ -13,6 +13,7 @@ title: "Lab Schedule"
 | 19 November | Thursday | 16:00–19:00 | 4P | Training (Part 2) |
 | 26 November | Thursday | 16:00–19:00 | 4P | Model Optimization |
 | 3 December | Thursday | 16:00–19:00 | 4P | Homework 2 - Introduction |
+| 7 December | Monday | 14:30–16:00 | 1T | Homework 2 - Group work |
 | 10 December | Thursday | 16:00–19:00 | 4P | Communication |
 | 14 December | Monday | 14:30–16:00 | 1T | Homework 2 - Group work |
 | 15 December | Tuesday | 11:30–13:00 | 1M | Homework 2 - Group work |
