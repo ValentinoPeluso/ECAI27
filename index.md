@@ -3,6 +3,11 @@ title: "Efficient Computing for AI"
 subtitle: "LAB Material and Assignments"
 ---
 
+## 3 December 2026
+
+- **docs: add homework 2 assignment**
+  - [homework/homework-2.md](homework/homework-2.md)
+
 ## 26 November 2026
 
 - **docs: add model quantization lab**
