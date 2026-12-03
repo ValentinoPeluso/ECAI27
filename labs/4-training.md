@@ -15,7 +15,7 @@ The training dataset is a custom dataset created with the help of an LLM. It was
 The dataset contains five classes:
 
 | Intent | Meaning |
-|---|---|
+| --- | --- |
 | `enable_cloud` | Enable the transmission of sensor readings to cloud storage. |
 | `disable_cloud` | Stop cloud transmission and keep readings on the device. |
 | `increase_interval` | Increase the time between consecutive measurements. |
@@ -42,7 +42,6 @@ results/
 ```
 
 Then download the script [predict_intent.py](../assets/downloads/predict_intent.py).
-
 
 ### 2.2 Test the classifier from the command line
 

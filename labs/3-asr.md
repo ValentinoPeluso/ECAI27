@@ -69,11 +69,11 @@ In VS Code, create a Python script that records audio from the USB microphone. U
   ```
 
 - `sd.InputStream` opens the microphone and calls `callback` periodically. The main `sd.InputStream` arguments are:
-    - `device`: select the microphone device;
-    - `channels`: the number of microphone channels (e.g., 1 for mono, 2 for stereo);
-    - `dtype`: the number of bits used to represent each recorded sample;
-    - `samplerate`: the sampling frequency in Hz; this example uses 48 kHz;
-    - `blocksize`: the number of frames in each block passed to the callback.
+  - `device`: select the microphone device;
+  - `channels`: the number of microphone channels (e.g., 1 for mono, 2 for stereo);
+  - `dtype`: the number of bits used to represent each recorded sample;
+  - `samplerate`: the sampling frequency in Hz; this example uses 48 kHz;
+  - `blocksize`: the number of frames in each block passed to the callback.
 
   ```python
   store_audio = True
@@ -140,7 +140,7 @@ transcription = processor.batch_decode(
 
 We will deploy Whisper on Deepnote using **LitServe**, a Python framework for exposing an AI model as a web service. LitServe creates an API endpoint that can receive audio through a HTTP request and return the model's transcription.
 
-![](../assets/images/litserve-architecture.png){width=90%}
+![LitServe architecture connecting a Raspberry Pi audio client to a cloud ASR service](../assets/images/litserve-architecture.png){width=90%}
 
 The Raspberry Pi sends audio to the service through an HTTP request and receives the transcription in the response. The measured request time includes communication between the RPI and the cloud, as well as inference on the server.
 
@@ -153,10 +153,10 @@ The Raspberry Pi sends audio to the service through an HTTP request and receives
 5. In your Raspberry Pi, modify the callback of the recording script to send recorded data to the Cloud API. Use `time()` to measure the round-trip time.
 6. Run the script and evaluates how it works.
 
-
 ### Hints
 
 - Import the required packages:
+
   ```python
   import base64
   import numpy as np
@@ -208,7 +208,7 @@ The Raspberry Pi sends audio to the service through an HTTP request and receives
 
 Moonshine is a family of speech-recognition models designed for live transcription and voice commands. It is an encoder-decoder Transformer that uses an audio front end based on learned 1D convolution layers to process the raw waveform and Rotary Positional Embeddings for efficient self-attention.
 
-![](../assets/images/moonshine.png){width=80%}
+![Moonshine speech-recognition model architecture](../assets/images/moonshine.png){width=80%}
 
 The `moonshine-voice` Python package provides a `MicTranscriber` class that captures microphone audio and streams transcription updates. On the first call to its `load()` method, the package downloads the model weights.
 

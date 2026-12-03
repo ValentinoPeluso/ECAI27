@@ -19,8 +19,7 @@ reuse, and simple OpenMP parallelism practiced in the course. The objective is
 to compare arithmetic savings and analytical operational intensity (OI) with
 measured kernel latency.
 
-# 4×4 Block-Sparse GEMM: 
-
+# 4×4 Block-Sparse GEMM
 
 ## 1. Example
 
@@ -408,7 +407,7 @@ block_row_idx = {0, 1, 1};
 ```
 
 | Stored position `p` | `block_row_idx[p]` | Block | Rows of $W$ |
-|---:|---:|---|---|
+| ---: | ---: | --- | --- |
 | 0 | 0 | $B_{00}$ | 0–3 |
 | 1 | 1 | $B_{10}$ | 4–7 |
 | 2 | 1 | $B_{11}$ | 4–7 |
@@ -523,7 +522,7 @@ for (size_t i = 0; i < m; ++i)
 The four indices have distinct roles:
 
 | Variable | Meaning |
-|---|---|
+| --- | --- |
 | `i` | Selects an input row. |
 | `g` | Selects an output-column group. |
 | `p` | Selects a stored block in the compressed block list. |
@@ -561,7 +560,7 @@ $$
 For example:
 
 | `g` | `col` | Global output column `j` |
-|---:|---:|---:|
+| ---: | ---: | ---: |
 | 0 | 0 | 0 |
 | 0 | 1 | 1 |
 | 0 | 2 | 2 |
@@ -636,7 +635,7 @@ This is just one contribution. The kernel repeats the operation for every local 
 The BCC representation separates three kinds of information:
 
 | Array | Purpose |
-|---|---|
+| --- | --- |
 | `block_col_ptr` | Identifies the range of stored blocks for each output-column group. |
 | `block_row_idx` | Identifies the block row occupied by each stored block. |
 | `block_values` | Stores the sixteen FP32 values of each retained block. |
@@ -659,7 +658,6 @@ Consider only one fixed test case with:
 $$
 M=128,\qquad K=N=512,\qquad nnzb=4096.
 $$
-
 
 # Goal
 
@@ -717,6 +715,7 @@ make src/sparse_gemm/test_kernel
 ./src/sparse_gemm/test_kernel
 ./src/sparse_gemm/benchmark --output results_run1.csv
 ```
+
 # Exercises
 
 Complete these tasks in order. First establish the baselines and validate the

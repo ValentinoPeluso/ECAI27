@@ -1,3 +1,3 @@
 # Efficient Computing for AI — Labs
 
-## Go to https://valentinopeluso.github.io/ECAI27/
+## [Go to the course website](https://valentinopeluso.github.io/ECAI27/)

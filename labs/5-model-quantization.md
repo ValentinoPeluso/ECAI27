@@ -14,9 +14,10 @@ Review `ECAI_05-Part-II_Optimization_II`, slides 132–195 before starting the e
 
 Go to [5.1 - Model Quantization.ipynb](https://deepnote.com/workspace/ECAI-27-e30878e0-87e9-4b7c-b044-c52c3f4dd72f/project/Material-3880e510-b64c-4bb5-b488-c2122d5d9e2d/notebook/51-Model-Quantization-9c11feaf3edc483f802171abb822de64?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=3880e510-b64c-4bb5-b488-c2122d5d9e2d) and quantize the model using the different strategies provided by ONNX Runtime. Measure the test accuracy for each quantized variant.
 
-See also: https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html
+See also: [ONNX Runtime quantization documentation](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html).
 
 ## RPI profiling
+
 Download [profile_onnx_runtime.py](../assets/downloads/profile_onnx_runtime.py) to the Raspberry Pi. Copy the ONNX models and `tokenizer.json` and `labels.json` into `results/` beside the script.
 
 From the directory containing the script, profile all models, e.g.:
@@ -27,7 +28,7 @@ python3 profile_onnx_runtime.py "Start sending measurements to cloud storage." \
 ```
 
 | Variant | Accuracy (%) | Change vs. FP32 (percentage points) | Storage (bytes) | Median latency (ms) | RAM (bytes) |
-|---|---:|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: | ---: |
 | FP32 | | | | | |
 | 4-bit weight-only | | | | | |
 | Dynamic 8-bit | | | | | |
