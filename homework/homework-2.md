@@ -172,7 +172,7 @@ Your script must combine four components:
      3. **Early Exit ($p_{\text{supp}} < \tau^*$):** Immediately classifies the utterance as `unknown` without invoking the intent classifier.
      4. **Escalation ($p_{\text{supp}} \ge \tau^*$):** Runs the intent classifier to predict the intent.
 
-3. **Moonshine ASR Listener & Command Callback (`on_transcript`):**
+3. **Moonshine ASR Listener & Command Callback (`on_line`):**
    * Starts the Moonshine `MicTranscriber` listener in the background before entering the main loop.
    * Inside the transcript-completion callback:
      * Calls the staged intent classification engine on the recognized text.

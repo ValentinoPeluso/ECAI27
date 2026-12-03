@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Capture and summarize an ONNX Runtime profiling trace for intent inference."""
 
 import argparse
