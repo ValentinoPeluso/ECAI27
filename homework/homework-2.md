@@ -119,8 +119,7 @@ Inspect the ONNX graph of `results/gatekeeper_fp32.onnx` (for example using `onn
 2. Identify which quantization strategy makes the most sense to minimize **both** storage size and Raspberry Pi 4 inference latency for the gatekeeper network.
 3. In your report, complete Table 2 and explain why your chosen scheme outperforms the others on this specific architecture (consider the breakdown of the different layers and ONNX operators).
 
-::: {.callout-warning}
-## Convert to ONNX opset 21 before 4-bit quantization
+::: {.callout-warning title="Convert to ONNX opset 21 before 4-bit quantization"}
 
 For the 4-bit quantization, load the ONNX model and convert it to opset 21 first. The 4-bit workflow does not support the opset 17 used in the training notebook. Use the following conversion code:
 

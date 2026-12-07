@@ -3,6 +3,11 @@ title: "Efficient Computing for AI"
 subtitle: "LAB Material and Assignments"
 ---
 
+## 7 December 2026
+
+- **docs: clarify 4-bit quantization opset requirement**
+  - [homework/homework-2.md](homework/homework-2.md)
+
 ## 3 December 2026
 
 - **docs: add December 7 homework session**
