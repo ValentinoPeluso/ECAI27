@@ -103,10 +103,6 @@ To test and debug HTTP requests before writing Python client code, we will use *
 
 In this exercise, you will set up a publisher-subscriber pipeline using the `paho-mqtt` library and a public MQTT broker.
 
-::: {.callout-note}
-If `paho-mqtt` is not installed in your environment, install it via `pip install paho-mqtt`. Note that `paho-mqtt` v2.x requires specifying `mqtt.CallbackAPIVersion.VERSION2` when instantiating `mqtt.Client()`.
-:::
-
 ### Starter Code: Basic MQTT Publisher
 
 ```python
