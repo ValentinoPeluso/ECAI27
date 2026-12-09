@@ -29,3 +29,7 @@ title: "Labs"
 ## 5. Model Quantization
 
 [Open the lab](5-model-quantization.md).
+
+## 6. Communication
+
+[Open the lab](6-communication.md).

@@ -46,6 +46,7 @@ website:
           - labs/3-asr.md
           - labs/4-training.md
           - labs/5-model-quantization.md
+          - labs/6-communication.md
 
       - href: homework/index.md
         text: Homework
