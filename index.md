@@ -3,6 +3,12 @@ title: "Efficient Computing for AI"
 subtitle: "LAB Material and Assignments"
 ---
 
+## 9 December 2026
+
+- **docs: add communication lab**
+  - [labs/6-communication.md](labs/6-communication.md)
+  - [labs/index.md](labs/index.md)
+
 ## 7 December 2026
 
 - **docs: clarify 4-bit quantization opset requirement**
