@@ -18,6 +18,7 @@ title: "Lab Schedule"
 | 14 December | Monday | 14:30–16:00 | 1T | Homework 2 - Group work |
 | 15 December | Tuesday | 11:30–13:00 | 1M | Homework 2 - Group work |
 | 17 December | Thursday | 16:00–19:00 | 4P | Homework 3 - Introduction |
+| 7 January | Thursday | 16:00–19:00 | 4P | Homework 3 - Group work |
 
 ## Homework delivery deadlines
 
