@@ -3,6 +3,11 @@ title: "Efficient Computing for AI"
 subtitle: "LAB Material and Assignments"
 ---
 
+## 14 December 2026
+
+- **docs: update schedule**
+  - [labs/schedule.md](labs/schedule.md)
+
 ## 9 December 2026
 
 - **docs: add communication lab**
