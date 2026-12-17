@@ -172,12 +172,14 @@ alerts = [json.loads(item.decode("utf-8")) for item in raw_alerts]
 # Returns a list of (timestamp_ms, value) tuples within [start_ms, end_ms]
 samples = r.ts().range(f"{mac_address}:temperature", start_ms, end_ms)
 values = [val for _, val in samples]
+
 ```
+
 :::
 
 ## 3. Cloud REST API Server (`rest_server.ipynb`) (2.0 points)
 
-In Deepnote, create the notebook `rest_server.ipynb` using **CherryPy** and `redis-py` to expose the four endpoints specified below. For each endpoint, determine the most appropriate HTTP method (`GET`, `POST`, `PUT`, or `DELETE`) based on its functional description and RESTful design principles. 
+In Deepnote, create the notebook `rest_server.ipynb` using **CherryPy** and `redis-py` to expose the four endpoints specified below. For each endpoint, determine the most appropriate HTTP method (`GET`, `POST`, `PUT`, or `DELETE`) based on its functional description and RESTful design principles.
 
 ### Endpoint 1: `<METHOD> /status`
 
@@ -195,7 +197,7 @@ In Deepnote, create the notebook `rest_server.ipynb` using **CherryPy** and `red
 
 * **Description:** Compute aggregated summary statistics over a sliding time window for the specified device.
 * **Path Parameters:** `mac_address` (`string`, required).
-* **Query Parameters:** `limit` (`int`, optional, default `10`, must satisfy $\text{limit} \geq 1$). 
+* **Query Parameters:** `limit` (`int`, optional, default `10`, must satisfy $\text{limit} \geq 1$).
 * **Behavior:** Query `<mac_address>:temperature` and `<mac_address>:humidity` to retrieve the latest `limit` entries and compute sample count, minimum, maximum, and mean (rounded to 2 decimal places).
 * **Status Codes:**
   * `200 OK`: Statistics computed successfully (if 0 samples fall inside the window, return `count: 0` and `null` for `min`, `max`, `mean`).
@@ -230,9 +232,9 @@ In Deepnote, create the notebook `rest_server.ipynb` using **CherryPy** and `red
     "count": 2,
     "alerts": [
       {
-        "timestamp_ms": 1737541260120, 
-        "temperature": 25.6, 
-        "threshold": 25.0, 
+        "timestamp_ms": 1737541260120,
+        "temperature": 25.6,
+        "threshold": 25.0,
         "excess": 0.6
       }
     ]
