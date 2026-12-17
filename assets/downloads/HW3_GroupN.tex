@@ -1,0 +1,101 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[
+    a4paper,
+    top=2.54cm,
+    bottom=2.54cm,
+    left=2.54cm,
+    right=2.54cm
+]{geometry}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+
+\setlist[itemize]{noitemsep, topsep=2pt}
+\setlist[enumerate]{noitemsep, topsep=2pt}
+
+\titleformat{\section}
+    {\large\bfseries}{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+    {\normalsize\bfseries}{\thesubsection.}{0.5em}{}
+
+% Placeholder for values to be filled in by students.
+\newcommand{\blank}[1][1.2cm]{\rule{#1}{0.4pt}}
+
+
+\begin{document}
+
+\begin{tcolorbox}[
+    colback=white,
+    colframe=black,
+    width=\textwidth,
+    arc=3mm,
+    boxrule=1pt
+]
+\begin{center}
+    \Large \textbf{Efficient Computing for Artificial Intelligence}\\[3pt]
+    \large \textbf{Homework 3}\\[5pt]
+    \textbf{\colorbox{yellow!30}{DUE DATE: 15 Jan (h23:59)}}\\[8pt]
+\end{center}
+
+\textbf{Submission Instructions:}\\[3pt]
+
+Each group must send an e-mail to
+\texttt{daniele.jahier@polito.it}, with
+\texttt{valentino.peluso@polito.it} in CC.
+Use the subject
+\textbf{ECAI27 Group\texttt{N}}, replacing \texttt{N} with
+the group ID.\\[3pt]
+
+Attach a single ZIP archive named
+\textbf{HW3\_Group\texttt{N}.zip}, containing:
+\begin{enumerate}
+    \item The code deliverables specified in each exercise.
+    \item The PDF report.
+\end{enumerate}
+
+Late submissions or submissions that do not comply with these
+instructions will be \textbf{automatically discarded}.
+\end{tcolorbox}
+
+\begin{center}
+\Large \textbf{HW3 -- Group\texttt{N}}\\
+\normalsize (Replace \texttt{N} with your group ID)\\[6pt]
+
+\begin{tabular}{lll}
+\textbf{Surname Name} (s\texttt{XXXXXX}) & \textbf{Surname Name} (s\texttt{XXXXXX}) & \textbf{Surname Name} (s\texttt{XXXXXX}) \\
+\end{tabular}
+\end{center}
+
+\section{REST API Design}
+Complete Table~\ref{tab:rest_methods} by specifying the most appropriate HTTP method (\texttt{GET}, \texttt{POST}, \texttt{PUT}, or \texttt{DELETE}) for each endpoint and briefly justifying your choice.
+
+\begin{table}[h!]
+\centering
+\caption{REST API HTTP method selection and justification.}
+\label{tab:rest_methods}
+\begin{tabularx}{\textwidth}{l c X}
+\toprule
+\textbf{Endpoint} & \textbf{Method} & \textbf{Reason} \\
+\midrule
+\texttt{/status} & & \\
+\addlinespace
+\texttt{/stats/\{mac\_address\}} & & \\
+\addlinespace
+\texttt{/alerts/\{mac\_address\}} & & \\
+\addlinespace
+\texttt{/config/\{mac\_address\}} & & \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}
