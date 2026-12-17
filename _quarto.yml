@@ -53,6 +53,7 @@ website:
         contents:
           - homework/homework-1.md
           - homework/homework-2.md
+          - homework/homework-3.md
 
       - href: resources/index.md
         text: Resources
